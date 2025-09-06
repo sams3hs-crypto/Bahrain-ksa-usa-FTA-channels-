@@ -1,0 +1,4 @@
+#EXTM3U
+# Failed to fetch Bahrain: HTTPSConnectionPool(host='iptv-org.github.io', port=443): Max retries exceeded with url: /iptv/countries/bh.m3u (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7eabf0116020>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))
+# Failed to fetch Saudi Arabia: HTTPSConnectionPool(host='iptv-org.github.io', port=443): Max retries exceeded with url: /iptv/countries/sa.m3u (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7eabf01165a0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))
+# Failed to fetch USA: HTTPSConnectionPool(host='iptv-org.github.io', port=443): Max retries exceeded with url: /iptv/countries/us.m3u (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7eabf00f19a0>: Failed to establish a new connection: [Errno -3] Temporary failure in name resolution'))
